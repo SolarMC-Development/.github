@@ -1,0 +1,47 @@
+name: Fejlrapport
+description: Hjælp os med at finde og rette en teknisk fejl.
+title: "[Fejl]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tak for din rapport. Søg efter eksisterende sager først.
+        Del aldrig adgangsoplysninger eller persondata. Sikkerhedsproblemer rapporteres privat efter SECURITY.md.
+  - type: textarea
+    id: beskrivelse
+    attributes:
+      label: Hvad er problemet?
+      description: Beskriv den forventede og faktiske opførsel.
+    validations:
+      required: true
+  - type: textarea
+    id: genskab
+    attributes:
+      label: Sådan genskabes fejlen
+      placeholder: |
+        1. Gå til ...
+        2. Udfør ...
+        3. Observer ...
+    validations:
+      required: true
+  - type: textarea
+    id: miljo
+    attributes:
+      label: Versioner og miljø
+      description: Angiv relevante Minecraft-, server- og pluginversioner samt testmiljø.
+    validations:
+      required: true
+  - type: textarea
+    id: dokumentation
+    attributes:
+      label: Anonymiserede loguddrag og skærmbilleder
+      description: Medtag kun oplysninger, der er nødvendige for fejlen. Fjern hemmeligheder og spillerdata.
+  - type: checkboxes
+    id: kontrol
+    attributes:
+      label: Før du indsender
+      options:
+        - label: Jeg har søgt efter eksisterende fejlrapporter.
+          required: true
+        - label: Rapporten indeholder ingen adgangsoplysninger eller persondata.
+          required: true
