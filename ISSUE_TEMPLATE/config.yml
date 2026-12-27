@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Spillerhjælp, køb og kontakt
+    url: https://solarmc.dk
+    about: Brug SolarMCs officielle kontaktmuligheder til spørgsmål om netværket.
+  - name: Rapportér et sikkerhedsproblem privat
+    url: https://github.com/SolarMC-Development/.github/blob/main/SECURITY.md
+    about: Læs sikkerhedspolitikken. Del aldrig sårbarheder eller adgangsoplysninger i en offentlig sag.
