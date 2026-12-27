@@ -1,0 +1,40 @@
+name: Forslag
+description: Foreslå en forbedring til SolarMCs tekniske projekter.
+title: "[Forslag]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Beskriv behovet, før du foreslår en løsning. Undersøg gerne eksisterende forslag først.
+        Spillerhjælp og køb håndteres gennem SolarMCs officielle kontaktmuligheder på solarmc.dk.
+  - type: textarea
+    id: behov
+    attributes:
+      label: Hvilket behov eller problem vil du løse?
+      description: Forklar, hvem der oplever problemet, og hvorfor det er vigtigt.
+    validations:
+      required: true
+  - type: textarea
+    id: losning
+    attributes:
+      label: Dit forslag
+      description: Beskriv den ønskede opførsel og et konkret eksempel.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativer
+    attributes:
+      label: Alternativer og hensyn
+      description: Beskriv andre muligheder og relevante hensyn til spilbalance, ydeevne eller kompatibilitet.
+  - type: textarea
+    id: kriterier
+    attributes:
+      label: Hvornår er forbedringen lykkedes?
+      description: Foreslå konkrete kriterier, som kan bruges til at vurdere løsningen.
+  - type: checkboxes
+    id: kontrol
+    attributes:
+      label: Før du indsender
+      options:
+        - label: Jeg har søgt efter lignende forslag.
+          required: true
